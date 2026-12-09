@@ -28,11 +28,11 @@ The first download is about 102 MB.
 ## Package contents
 
 The submitted package
-(`apprise-api-fe2131art.tar.gz`, one per
+(`apprise-fe2131art.tar.gz`, one per
 architecture) contains `config.ini`,
 `docker-compose.yml`,
-`apprise-api-fe2131art.lang` and
-`apprise-api-fe2131art.svg`. Run
+`apprise-fe2131art.lang` and
+`apprise-fe2131art.svg`. Run
 `python3 build_packages.py` to rebuild both
 architecture archives deterministically into
 `dist/`; the rebuild is byte-identical to the

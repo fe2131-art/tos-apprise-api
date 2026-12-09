@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 KEY = "apprise-api"
-APP_ID = "apprise-api-fe2131art"
+APP_ID = "apprise-fe2131art"
 VERSION = "2.4.0"
 HOST_PORT = 18187
 PUBLISHER = "fe2131-art"
