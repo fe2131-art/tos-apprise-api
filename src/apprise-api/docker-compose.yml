@@ -1,0 +1,90 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Apprise API image (caronc/apprise on
+    # Docker Hub, published by the upstream author),
+    # version-pinned to 2.4.0 for amd64 and arm64
+    # (verified from the registry index), not latest.
+    # A unified notification gateway with a web UI in
+    # one container: one API call sends to 80+
+    # notification services (Slack, Discord, email
+    # and more) that you configure. No external
+    # database is needed; saved configurations live
+    # in /config (simple stateful mode), attachments
+    # in /attach and custom plugins in /plugin.
+    image: caronc/apprise:2.4.0
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # The TOS data folder holds config/ (saved
+      # notification configurations as {key}.cfg /
+      # {key}.yml files, the persistent store, and
+      # the generated secret files below), attach/
+      # (uploaded attachments) and plugin/ (optional
+      # custom Apprise plugins). An empty folder is
+      # safe: first start creates what it needs
+      # (verified live).
+      - /Volume1/DockerAppData/__APP_ID__/data/config:/config
+      - /Volume1/DockerAppData/__APP_ID__/data/attach:/attach
+      - /Volume1/DockerAppData/__APP_ID__/data/plugin:/plugin
+    # Web UI / API port only (8000 inside the
+    # container).
+    ports:
+      - "18187:8000"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      # Saved configurations are plain files in
+      # /config keyed by Config ID; no external
+      # database server is required.
+      - APPRISE_STATEFUL_MODE=simple
+      # Authentication is OFF by default upstream, so
+      # this package turns it on: every request needs
+      # credentials. The administrator username is
+      # admin; the password is generated per
+      # installation by the entrypoint below.
+      - APPRISE_AUTH_REQUIRED=yes
+      - APPRISE_USER=admin
+      # One gunicorn worker, as the upstream README
+      # suggests for light-weight home use, instead
+      # of (2 x CPUs) + 1.
+      - APPRISE_WORKER_COUNT=1
+    # No credential is packaged. On first start this
+    # entrypoint generates three random secrets and
+    # saves them in the TOS data folder (config/,
+    # mode 600): .password (the initial admin
+    # password), .web_auth_secret (signs browser
+    # logins) and .secret_key (the Django SECRET_KEY;
+    # upstream otherwise falls back to a fixed value
+    # published in its source). Later starts reuse
+    # those files. Sign in as admin with the
+    # .password value. Notification URLs you save
+    # contain tokens and other secrets, and the
+    # server sends out to the services you configure
+    # over plain HTTP, so use it only on a trusted
+    # LAN and never expose it to the internet (see
+    # the .lang). It then execs the image's own
+    # startup unchanged.
+    entrypoint: ["sh", "-c", "mkdir -p /config /attach /plugin; for f in .password .web_auth_secret .secret_key; do if [ ! -s /config/$$f ]; then head -c 24 /dev/urandom | od -An -tx1 | tr -d ' \\n' > /config/$$f && chmod 600 /config/$$f; fi; done; APPRISE_PASSWORD=$$(cat /config/.password); APPRISE_WEB_AUTH_SECRET=$$(cat /config/.web_auth_secret); SECRET_KEY=$$(cat /config/.secret_key); export APPRISE_PASSWORD APPRISE_WEB_AUTH_SECRET SECRET_KEY; exec /opt/apprise/webapp/supervisord-startup"]
+    healthcheck:
+      # The image ships NO healthcheck of its own, so
+      # the compose adds one: /status answers 200
+      # with OK once the server is up, but it requires
+      # authentication in this package, so the probe
+      # signs in as admin with the generated
+      # .password file. The image ships curl (verified
+      # live). Proxy variables are unset first so the
+      # probe always goes directly to loopback even if
+      # the host environment defines a proxy. Verified
+      # live: exit 0 against the running server,
+      # exit 1 against a wrong port.
+      test: ["CMD-SHELL", "unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY; curl -fs -u admin:$$(cat /config/.password) http://127.0.0.1:8000/status || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18187
+    protocol: http

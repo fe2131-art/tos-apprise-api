@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Apprise API TOS 7 Docker application.
+# File name MUST be: apprise-api.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Apprise API 是运行在您的 TerraMaster NAS 单个容器中的统一通知网关，带 Web 界面：一次 API 调用即可发送到您配置的 80 多种通知服务（Slack、Discord、电子邮件等）。基于官方 caronc/apprise Docker Hub 容器镜像打包（MIT）。保存的通知配置、附件和插件保存在应用数据文件夹中，无需外部数据库。身份验证已启用：以 admin 登录，随机生成的初始密码保存在数据文件夹的 config/.password 中。您保存的通知 URL 包含令牌等秘密。它使用明文 HTTP 并向您配置的服务发送通知，请仅在可信局域网中使用，切勿暴露到互联网。首次下载约 102 MB。"
+
+[zh-hk]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Apprise API 是運行在您的 TerraMaster NAS 單個容器中的統一通知閘道，帶 Web 介面：一次 API 呼叫即可傳送到您配置的 80 多種通知服務（Slack、Discord、電子郵件等）。基於官方 caronc/apprise Docker Hub 容器映像打包（MIT）。儲存的通知配置、附件和外掛保存在應用程式資料夾中，無需外部資料庫。身分驗證已啟用：以 admin 登入，隨機產生的初始密碼保存在資料夾的 config/.password 中。您儲存的通知 URL 包含權杖等秘密。它使用明文 HTTP 並向您配置的服務傳送通知，請僅在可信區域網路中使用，切勿暴露到網際網路。首次下載約 102 MB。"
+
+[en-us]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Apprise API is a unified notification gateway with a web UI, in a single container on your TerraMaster NAS: one API call sends to 80+ notification services (Slack, Discord, email and more) that you configure. Packaged from the official caronc/apprise Docker Hub container image (MIT). Saved notification configurations, attachments and plugins are stored in the app data folder; no external database is needed. Authentication is enabled: sign in as admin with the randomly generated initial password saved in config/.password in the data folder. The notification URLs you save contain tokens and other secrets. It serves plain HTTP and sends out to the services you configure, so use it only on a trusted LAN and never expose it to the internet. First download about 102 MB."
+
+[ko-kr]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Apprise API는 TerraMaster NAS의 단일 컨테이너에서 실행되는 웹 UI를 갖춘 통합 알림 게이트웨이입니다. 한 번의 API 호출로 구성한 80개 이상의 알림 서비스(Slack, Discord, 이메일 등)에 보낼 수 있습니다. 공식 caronc/apprise Docker Hub 컨테이너 이미지(MIT)를 기반으로 패키징되었습니다. 저장된 알림 설정, 첨부 파일, 플러그인은 앱 데이터 폴더에 저장되며 외부 데이터베이스가 필요 없습니다. 인증이 활성화되어 있습니다: 데이터 폴더의 config/.password에 저장된 무작위 생성 초기 비밀번호로 admin으로 로그인하세요. 저장하는 알림 URL에는 토큰 등 비밀이 포함됩니다. 평문 HTTP를 사용하고 구성한 서비스로 전송하므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마세요. 첫 다운로드 약 102 MB."
+
+[ja-jp]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Apprise API は、TerraMaster NAS 上の単一コンテナで動作する、Web UI 付きの統一通知ゲートウェイです。1回の API 呼び出しで、設定した80以上の通知先（Slack、Discord、メール等）へ送信できます。公式 caronc/apprise Docker Hub コンテナイメージ（MIT）からパッケージングされています。保存した通知設定・添付ファイル・プラグインはアプリのデータフォルダに保存され、外部データベースは不要です。認証は有効化されています。データフォルダの config/.password に保存されたランダム生成の初期パスワードで admin としてサインインしてください。保存する通知先 URL にはトークン等の秘密が含まれます。平文 HTTP で、設定した通知先へ外部送信するため、信頼できる LAN でのみ使用し、インターネットには決して公開しないでください。初回ダウンロードは約 102 MB です。"
+
+[de-de]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Apprise API ist ein einheitliches Benachrichtigungs-Gateway mit Web-UI, in einem einzigen Container auf Ihrem TerraMaster NAS: Ein API-Aufruf sendet an über 80 von Ihnen konfigurierte Benachrichtigungsdienste (Slack, Discord, E-Mail und mehr). Paketiert aus dem offiziellen caronc/apprise Docker-Hub-Container-Image (MIT). Gespeicherte Benachrichtigungskonfigurationen, Anhänge und Plugins werden im App-Datenordner gespeichert; keine externe Datenbank nötig. Authentifizierung ist aktiviert: Melden Sie sich als admin mit dem zufällig generierten Anfangspasswort an, das in config/.password im Datenordner gespeichert ist. Die von Ihnen gespeicherten Benachrichtigungs-URLs enthalten Tokens und andere Geheimnisse. Es nutzt unverschlüsseltes HTTP und sendet an die von Ihnen konfigurierten Dienste, verwenden Sie es daher nur in einem vertrauenswürdigen LAN und stellen Sie es niemals ins Internet. Erster Download ca. 102 MB."
+
+[fr-fr]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Apprise API est une passerelle de notification unifiée avec interface Web, dans un seul conteneur sur votre NAS TerraMaster : un appel d'API envoie vers plus de 80 services de notification que vous configurez (Slack, Discord, e-mail et plus). Empaqueté à partir de l'image de conteneur officielle caronc/apprise de Docker Hub (MIT). Les configurations de notification enregistrées, les pièces jointes et les plugins sont stockés dans le dossier de données de l'application ; aucune base de données externe n'est requise. L'authentification est activée : connectez-vous en tant qu'admin avec le mot de passe initial généré aléatoirement, enregistré dans config/.password dans le dossier de données. Les URL de notification que vous enregistrez contiennent des jetons et d'autres secrets. Il utilise HTTP en clair et envoie vers les services que vous configurez, utilisez-le donc uniquement sur un réseau local de confiance et ne l'exposez jamais à Internet. Premier téléchargement d'environ 102 Mo."
+
+[it-it]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Apprise API è un gateway di notifica unificato con interfaccia Web, in un singolo container sul tuo NAS TerraMaster: una chiamata API invia a oltre 80 servizi di notifica che configuri (Slack, Discord, e-mail e altro). Pacchettizzato dall'immagine container ufficiale caronc/apprise di Docker Hub (MIT). Le configurazioni di notifica salvate, gli allegati e i plugin sono salvati nella cartella dati dell'app; non serve alcun database esterno. L'autenticazione è attiva: accedi come admin con la password iniziale generata casualmente e salvata in config/.password nella cartella dati. Gli URL di notifica che salvi contengono token e altri segreti. Usa HTTP in chiaro e invia ai servizi che configuri, quindi usalo solo su una LAN fidata e non esporlo mai a Internet. Primo download circa 102 MB."
+
+[es-es]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Apprise API es una pasarela de notificaciones unificada con interfaz web, en un único contenedor en su NAS TerraMaster: una llamada a la API envía a más de 80 servicios de notificación que usted configure (Slack, Discord, correo y más). Empaquetado desde la imagen de contenedor oficial caronc/apprise de Docker Hub (MIT). Las configuraciones de notificación guardadas, los adjuntos y los complementos se guardan en la carpeta de datos de la aplicación; no se necesita ninguna base de datos externa. La autenticación está activada: inicie sesión como admin con la contraseña inicial generada aleatoriamente y guardada en config/.password en la carpeta de datos. Las URL de notificación que guarde contienen tokens y otros secretos. Usa HTTP sin cifrar y envía a los servicios que configure, así que úselo solo en una LAN de confianza y nunca lo exponga a Internet. Primera descarga de unos 102 MB."
+
+[hu-hu]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Az Apprise API egy egységes értesítési átjáró webes felülettel, egyetlen konténerben a TerraMaster NAS-on: egyetlen API-hívás több mint 80, Ön által konfigurált értesítési szolgáltatásnak küld (Slack, Discord, e-mail és mások). A hivatalos caronc/apprise Docker Hub konténerképből csomagolva (MIT). A mentett értesítési konfigurációk, mellékletek és bővítmények az alkalmazás adatkönyvtárában tárolódnak; nincs szükség külső adatbázisra. A hitelesítés engedélyezve van: jelentkezzen be adminként a véletlenszerűen generált kezdeti jelszóval, amely az adatkönyvtár config/.password fájljában található. A mentett értesítési URL-ek tokeneket és más titkokat tartalmaznak. Titkosítatlan HTTP-t használ, és az Ön által konfigurált szolgáltatásoknak küld, ezért csak megbízható LAN-on használja, és soha ne tegye ki az internetre. Első letöltés kb. 102 MB."
+
+[pl-pl]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Apprise API to ujednolicona brama powiadomień z interfejsem Web, w jednym kontenerze na Twoim NAS TerraMaster: jedno wywołanie API wysyła do ponad 80 skonfigurowanych przez Ciebie usług powiadomień (Slack, Discord, e-mail i inne). Spakowany z oficjalnego obrazu kontenera caronc/apprise z Docker Hub (MIT). Zapisane konfiguracje powiadomień, załączniki i wtyczki są przechowywane w folderze danych aplikacji; nie jest potrzebna zewnętrzna baza danych. Uwierzytelnianie jest włączone: zaloguj się jako admin losowo wygenerowanym hasłem początkowym zapisanym w config/.password w folderze danych. Zapisywane adresy URL powiadomień zawierają tokeny i inne sekrety. Używa niezaszyfrowanego HTTP i wysyła do skonfigurowanych usług, więc używaj go tylko w zaufanej sieci LAN i nigdy nie wystawiaj do internetu. Pierwsze pobranie ok. 102 MB."
+
+[tr-tr]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Apprise API, TerraMaster NAS'ınızda tek bir kapsayıcıda çalışan, Web arayüzlü birleşik bir bildirim ağ geçididir: tek bir API çağrısı, yapılandırdığınız 80'den fazla bildirim hizmetine (Slack, Discord, e-posta ve daha fazlası) gönderir. Resmi caronc/apprise Docker Hub kapsayıcı görüntüsünden paketlenmiştir (MIT). Kaydedilen bildirim yapılandırmaları, ekler ve eklentiler uygulama veri klasöründe saklanır; harici veritabanı gerekmez. Kimlik doğrulama etkindir: veri klasöründeki config/.password içinde saklanan rastgele üretilmiş ilk parolayla admin olarak giriş yapın. Kaydettiğiniz bildirim URL'leri tokenlar ve başka sırlar içerir. Düz HTTP kullanır ve yapılandırdığınız hizmetlere gönderir, bu yüzden yalnızca güvenilir bir LAN'da kullanın ve asla internete açmayın. İlk indirme yaklaşık 102 MB."
+
+[ru-ru]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Apprise API — это единый шлюз уведомлений с веб-интерфейсом, в одном контейнере на вашем NAS TerraMaster: один вызов API отправляет в более чем 80 настроенных вами служб уведомлений (Slack, Discord, электронная почта и другие). Упакован из официального контейнерного образа caronc/apprise с Docker Hub (MIT). Сохранённые конфигурации уведомлений, вложения и плагины хранятся в папке данных приложения; внешняя база данных не нужна. Аутентификация включена: войдите как admin со случайно сгенерированным начальным паролем, сохранённым в config/.password в папке данных. Сохраняемые URL уведомлений содержат токены и другие секреты. Он использует незашифрованный HTTP и отправляет в настроенные вами службы, поэтому используйте его только в доверенной локальной сети и никогда не открывайте в интернет. Первая загрузка около 102 МБ."
+
+[pt-pt]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "O Apprise API é uma gateway de notificações unificada com interface Web, num único contentor no seu NAS TerraMaster: uma chamada de API envia para mais de 80 serviços de notificação que configurar (Slack, Discord, e-mail e mais). Empacotado a partir da imagem de contentor oficial caronc/apprise do Docker Hub (MIT). As configurações de notificação guardadas, os anexos e os plugins são guardados na pasta de dados da aplicação; não é necessária nenhuma base de dados externa. A autenticação está ativada: inicie sessão como admin com a palavra-passe inicial gerada aleatoriamente e guardada em config/.password na pasta de dados. Os URL de notificação que guardar contêm tokens e outros segredos. Utiliza HTTP simples e envia para os serviços que configurar, por isso utilize-o apenas numa LAN de confiança e nunca o exponha à Internet. Primeira transferência de cerca de 102 MB."
+
+[cs-cz]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Apprise API je jednotná brána pro oznámení s webovým rozhraním, v jednom kontejneru na vašem NAS TerraMaster: jedno volání API odešle do více než 80 vámi nastavených oznamovacích služeb (Slack, Discord, e-mail a další). Zabaleno z oficiálního kontejnerového obrazu caronc/apprise z Docker Hub (MIT). Uložené konfigurace oznámení, přílohy a pluginy jsou uloženy ve složce dat aplikace; není potřeba žádná externí databáze. Ověřování je zapnuté: přihlaste se jako admin náhodně vygenerovaným počátečním heslem uloženým v config/.password ve složce dat. Uložené URL oznámení obsahují tokeny a další tajemství. Používá nešifrované HTTP a odesílá do vámi nastavených služeb, proto jej používejte pouze v důvěryhodné LAN a nikdy jej nevystavujte internetu. První stažení asi 102 MB."
+
+[da-dk]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Apprise API er en samlet notifikationsgateway med web-UI, i en enkelt container på din TerraMaster NAS: ét API-kald sender til over 80 notifikationstjenester, du konfigurerer (Slack, Discord, e-mail og mere). Pakket fra det officielle caronc/apprise Docker Hub-containerimage (MIT). Gemte notifikationskonfigurationer, vedhæftede filer og plugins gemmes i appens datamappe; der er ikke brug for en ekstern database. Godkendelse er aktiveret: log ind som admin med den tilfældigt genererede startadgangskode, der er gemt i config/.password i datamappen. De notifikations-URL'er, du gemmer, indeholder tokens og andre hemmeligheder. Den bruger ukrypteret HTTP og sender til de tjenester, du konfigurerer, så brug den kun på et betroet LAN, og udsæt den aldrig for internettet. Første download ca. 102 MB."
+
+[nl-nl]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Apprise API is een uniforme meldingsgateway met web-UI, in één container op uw TerraMaster NAS: één API-aanroep verzendt naar meer dan 80 meldingsdiensten die u configureert (Slack, Discord, e-mail en meer). Verpakt vanuit de officiële caronc/apprise Docker Hub-containerimage (MIT). Opgeslagen meldingsconfiguraties, bijlagen en plug-ins worden opgeslagen in de gegevensmap van de app; er is geen externe database nodig. Authenticatie is ingeschakeld: meld u aan als admin met het willekeurig gegenereerde beginwachtwoord dat is opgeslagen in config/.password in de gegevensmap. De meldings-URL's die u opslaat bevatten tokens en andere geheimen. Het gebruikt onversleuteld HTTP en verzendt naar de diensten die u configureert, gebruik het dus alleen op een vertrouwd LAN en stel het nooit bloot aan internet. Eerste download ongeveer 102 MB."
+
+[nb-no]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Apprise API er en enhetlig varslingsgateway med webgrensesnitt, i én container på din TerraMaster NAS: ett API-kall sender til over 80 varslingstjenester du konfigurerer (Slack, Discord, e-post og mer). Pakket fra det offisielle caronc/apprise Docker Hub-containerbildet (MIT). Lagrede varslingskonfigurasjoner, vedlegg og plugins lagres i appens datamappe; ingen ekstern database er nødvendig. Autentisering er aktivert: logg inn som admin med det tilfeldig genererte startpassordet som er lagret i config/.password i datamappen. Varslings-URL-ene du lagrer inneholder tokens og andre hemmeligheter. Den bruker ukryptert HTTP og sender til tjenestene du konfigurerer, så bruk den bare på et pålitelig LAN og aldri eksponer den mot internett. Første nedlasting ca. 102 MB."
+
+[sv-se]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Apprise API är en enhetlig aviseringsgateway med webbgränssnitt, i en enda container på din TerraMaster NAS: ett API-anrop skickar till över 80 aviseringstjänster som du konfigurerar (Slack, Discord, e-post och mer). Paketerad från den officiella caronc/apprise Docker Hub-containeravbilden (MIT). Sparade aviseringskonfigurationer, bilagor och plugins lagras i appens datamapp; ingen extern databas behövs. Autentisering är aktiverad: logga in som admin med det slumpmässigt genererade startlösenordet som sparats i config/.password i datamappen. De aviserings-URL:er du sparar innehåller tokens och andra hemligheter. Den använder okrypterad HTTP och skickar till tjänsterna du konfigurerar, så använd den bara på ett pålitligt LAN och exponera den aldrig mot internet. Första nedladdning ca 102 MB."
+
+[el-gr]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Το Apprise API είναι μια ενοποιημένη πύλη ειδοποιήσεων με διεπαφή Web, σε ένα μόνο κοντέινερ στο TerraMaster NAS σας: μία κλήση API στέλνει σε περισσότερες από 80 υπηρεσίες ειδοποιήσεων που διαμορφώνετε (Slack, Discord, email και άλλα). Συσκευασμένο από την επίσημη εικόνα κοντέινερ caronc/apprise του Docker Hub (MIT). Οι αποθηκευμένες διαμορφώσεις ειδοποιήσεων, τα συνημμένα και τα πρόσθετα αποθηκεύονται στον φάκελο δεδομένων της εφαρμογής· δεν απαιτείται εξωτερική βάση δεδομένων. Ο έλεγχος ταυτότητας είναι ενεργοποιημένος: συνδεθείτε ως admin με τον τυχαία παραγόμενο αρχικό κωδικό που είναι αποθηκευμένος στο config/.password στον φάκελο δεδομένων. Τα URL ειδοποιήσεων που αποθηκεύετε περιέχουν διακριτικά και άλλα μυστικά. Χρησιμοποιεί απλό HTTP και στέλνει στις υπηρεσίες που διαμορφώνετε, οπότε χρησιμοποιήστε το μόνο σε αξιόπιστο LAN και μην το εκθέτετε ποτέ στο διαδίκτυο. Πρώτη λήψη περίπου 102 MB."
+
+[ro-ro]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Apprise API este un gateway unificat de notificări cu interfață Web, într-un singur container pe NAS-ul dvs. TerraMaster: un apel API trimite către peste 80 de servicii de notificare pe care le configurați (Slack, Discord, e-mail și altele). Ambalat din imaginea oficială de container caronc/apprise de pe Docker Hub (MIT). Configurațiile de notificare salvate, atașamentele și pluginurile sunt stocate în folderul de date al aplicației; nu este necesară o bază de date externă. Autentificarea este activată: conectați-vă ca admin cu parola inițială generată aleatoriu, salvată în config/.password în folderul de date. URL-urile de notificare pe care le salvați conțin tokenuri și alte secrete. Folosește HTTP simplu și trimite către serviciile pe care le configurați, așa că folosiți-l doar într-un LAN de încredere și nu îl expuneți niciodată la internet. Prima descărcare de aproximativ 102 MB."
+
+[th-th]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Apprise API คือเกตเวย์การแจ้งเตือนแบบรวมศูนย์พร้อม UI เว็บ ในคอนเทนเนอร์เดียวบน TerraMaster NAS ของคุณ: การเรียก API ครั้งเดียวส่งไปยังบริการแจ้งเตือนกว่า 80 บริการที่คุณกำหนดค่า (Slack, Discord, อีเมล และอื่นๆ) แพ็กเกจจากอิมเมจคอนเทนเนอร์อย่างเป็นทางการ caronc/apprise บน Docker Hub (MIT) การกำหนดค่าการแจ้งเตือนที่บันทึกไว้ ไฟล์แนบ และปลั๊กอินจะถูกเก็บไว้ในโฟลเดอร์ข้อมูลของแอป ไม่จำเป็นต้องใช้ฐานข้อมูลภายนอก เปิดใช้การยืนยันตัวตนแล้ว: เข้าสู่ระบบในชื่อ admin ด้วยรหัสผ่านเริ่มต้นที่สร้างแบบสุ่มและเก็บไว้ใน config/.password ในโฟลเดอร์ข้อมูล URL การแจ้งเตือนที่คุณบันทึกมีโทเค็นและความลับอื่นๆ ใช้ HTTP แบบไม่เข้ารหัสและส่งไปยังบริการที่คุณกำหนดค่า จึงใช้เฉพาะใน LAN ที่เชื่อถือได้เท่านั้น และอย่าเปิดเผยสู่อินเทอร์เน็ตเด็ดขาด ดาวน์โหลดครั้งแรกประมาณ 102 MB"
+
+[vi-vn]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Apprise API là cổng thông báo hợp nhất có giao diện Web, trong một vùng chứa duy nhất trên NAS TerraMaster của bạn: một lệnh gọi API gửi tới hơn 80 dịch vụ thông báo mà bạn cấu hình (Slack, Discord, email và hơn nữa). Được đóng gói từ hình ảnh vùng chứa chính thức caronc/apprise trên Docker Hub (MIT). Cấu hình thông báo đã lưu, tệp đính kèm và plugin được lưu trong thư mục dữ liệu của ứng dụng; không cần cơ sở dữ liệu bên ngoài. Xác thực đã được bật: đăng nhập với tên admin bằng mật khẩu ban đầu được tạo ngẫu nhiên và lưu trong config/.password trong thư mục dữ liệu. Các URL thông báo bạn lưu chứa mã thông báo và các bí mật khác. Nó sử dụng HTTP thuần và gửi tới các dịch vụ bạn cấu hình, vì vậy chỉ sử dụng trên LAN đáng tin cậy và không bao giờ phơi bày ra internet. Tải xuống lần đầu khoảng 102 MB."
+
+[id-id]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Apprise API adalah gateway notifikasi terpadu dengan UI web, dalam satu kontainer di NAS TerraMaster Anda: satu panggilan API mengirim ke lebih dari 80 layanan notifikasi yang Anda konfigurasikan (Slack, Discord, email, dan lainnya). Dikemas dari image kontainer resmi caronc/apprise di Docker Hub (MIT). Konfigurasi notifikasi yang disimpan, lampiran, dan plugin disimpan di folder data aplikasi; tidak diperlukan basis data eksternal. Autentikasi diaktifkan: masuk sebagai admin dengan kata sandi awal yang dibuat secara acak dan disimpan di config/.password di folder data. URL notifikasi yang Anda simpan berisi token dan rahasia lainnya. Ia menggunakan HTTP biasa dan mengirim ke layanan yang Anda konfigurasikan, jadi gunakan hanya di LAN tepercaya dan jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 102 MB."
+
+[ar-sa]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Apprise API هي بوابة إشعارات موحدة بواجهة ويب، في حاوية واحدة على جهاز TerraMaster NAS الخاص بك: استدعاء API واحد يرسل إلى أكثر من 80 خدمة إشعارات تقوم بتكوينها (Slack وDiscord والبريد الإلكتروني والمزيد). تم تجميعها من صورة الحاوية الرسمية caronc/apprise على Docker Hub (MIT). يتم تخزين تكوينات الإشعارات المحفوظة والمرفقات والإضافات في مجلد بيانات التطبيق؛ لا حاجة لقاعدة بيانات خارجية. المصادقة مفعّلة: سجّل الدخول باسم admin بكلمة المرور الأولية المولّدة عشوائيًا والمحفوظة في config/.password في مجلد البيانات. تحتوي عناوين URL للإشعارات التي تحفظها على رموز وأسرار أخرى. تستخدم HTTP غير مشفر وترسل إلى الخدمات التي تكوّنها، لذا استخدمها فقط على شبكة محلية موثوقة ولا تعرّضها أبدًا للإنترنت. التنزيل الأول حوالي 102 MB."
+
+[he-il]
+name = "Apprise API"
+auth = "__PUBLISHER__"
+descript = "Apprise API הוא שער התראות מאוחד עם ממשק Web, במכל אחד ב-NAS TerraMaster שלך: קריאת API אחת שולחת ליותר מ-80 שירותי התראות שאתה מגדיר (Slack, Discord, דוא\"ל ועוד). ארוז מתמונת המכל הרשמית caronc/apprise ב-Docker Hub (MIT). תצורות ההתראות השמורות, הקבצים המצורפים והתוספים נשמרים בתיקיית הנתונים של האפליקציה; אין צורך במסד נתונים חיצוני. האימות מופעל: היכנס כ-admin עם הסיסמה הראשונית שנוצרה באקראי ונשמרה ב-config/.password בתיקיית הנתונים. כתובות ה-URL של ההתראות שאתה שומר מכילות אסימונים וסודות אחרים. הוא משתמש ב-HTTP רגיל ושולח לשירותים שאתה מגדיר, לכן השתמש בו רק ב-LAN מהימן ולעולם אל תחשוף אותו לאינטרנט. הורדה ראשונה כ-102 MB."
